@@ -1,3 +1,5 @@
+### AWS Hands-on Tutorial
+
 # Chat bot with history
 
 A tiny Python CLI app that talks to an AWS Bedrock text model while **keeping a running history** of the conversation.  
