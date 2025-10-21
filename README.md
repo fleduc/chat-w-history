@@ -123,6 +123,8 @@ Simply type: exit
 
 * This keeps the entire thread as context for subsequent questions.
 
+Link to tutorial: [Udemy - amazon-bedrock-aws-generative-ai](https://www.udemy.com/course/amazon-bedrock-aws-generative-ai/learn/lecture/42772622#overview)
+
 ## 6) Safety & costs
 
 * Each Bedrock request incurs cost; keep token limits reasonable.
